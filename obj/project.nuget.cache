@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "LOzDuB/JTSM=",
+  "dgSpecHash": "qxEe7v9U1to=",
   "success": true,
   "projectFilePath": "C:\\Users\\pedro\\Documents\\Etec HAS\\C#\\RpgApi\\RpgApi.csproj",
   "expectedPackageFiles": [
@@ -60,15 +60,6 @@
     "C:\\Users\\pedro\\.nuget\\packages\\system.security.cryptography.protecteddata\\9.0.11\\system.security.cryptography.protecteddata.9.0.11.nupkg.sha512"
   ],
   "logs": [
-    {
-      "code": "Undefined",
-      "level": "Warning",
-      "message": "Problema ao ler o arquivo de cache C:\\Users\\pedro\\Documents\\Etec HAS\\C#\\RpgApi\\obj\\project.nuget.cache: '<' is an invalid start of a property name. Expected a '\"'. Path: $ | LineNumber: 2 | BytePositionInLine: 0.",
-      "projectPath": "C:\\Users\\pedro\\Documents\\Etec HAS\\C#\\RpgApi\\RpgApi.csproj",
-      "warningLevel": 1,
-      "filePath": "C:\\Users\\pedro\\Documents\\Etec HAS\\C#\\RpgApi\\RpgApi.csproj",
-      "targetGraphs": []
-    },
     {
       "code": "NU1903",
       "level": "Warning",

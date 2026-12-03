@@ -34,7 +34,8 @@ namespace RpgApi.Controllers
             List<Claim> claims = new List<Claim>
             {
                 new Claim(ClaimTypes.NameIdentifier, usuario.Id.ToString()),
-                new Claim(ClaimTypes.Name, usuario.Username)
+                new Claim(ClaimTypes.Name, usuario.Username),
+                new Claim(ClaimTypes.Role, usuario.Perfil)
             };
             SymmetricSecurityKey key = new SymmetricSecurityKey(Encoding.UTF8
             .GetBytes(_configuration.GetSection("ConfiguracaoToken:Chave").Value));
@@ -109,8 +110,8 @@ namespace RpgApi.Controllers
 
                     usuario.PasswordHash = null;
                     usuario.PasswordSalt = null;
-                    usuario.Token = CriarToken(usuario);
 
+                    usuario.Token = CriarToken(usuario);
                     return Ok(usuario);
                 }
             }

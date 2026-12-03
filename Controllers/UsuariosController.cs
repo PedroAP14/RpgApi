@@ -109,10 +109,7 @@ namespace RpgApi.Controllers
 
                     usuario.PasswordHash = null;
                     usuario.PasswordSalt = null;
-<<<<<<< HEAD
                     usuario.Token = CriarToken(usuario);
-=======
->>>>>>> 2010c5f78d29d9f9ad522b094ea762641edff05c
 
                     return Ok(usuario);
                 }
